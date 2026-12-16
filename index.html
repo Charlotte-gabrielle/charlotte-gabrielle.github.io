@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -81,6 +81,7 @@
       padding: 10px 12px;
       border-radius: 10px;
       margin-bottom: 20px;
+      line-height: 1.45;
     }
     .tags {
       display: flex;
@@ -108,23 +109,12 @@
       border-radius: 4px 4px 2px 2px;
       opacity: 0.9;
     }
-    .soon {
-      background: #f1f5f9;
-      opacity: 0.85;
-    }
-    .soon .badge {
-      color: #475569;
-      background: #e2e8f0;
-    }
-    .soon h2 { color: #334155; }
-    .soon .tag { color: #475569; }
-    .soon .bars span { background: #94a3b8; }
   </style>
 </head>
 <body>
   <div class="container">
     <h1>Karolina Szałas • Data Analyst</h1>
-    <p class="subtitle">Excel • SQL • Power BI • Power Query • DAX </p>
+    <p class="subtitle">Excel • SQL • Power BI • Power Query • DAX</p>
 
     <div class="grid">
       <!-- KAFELEK 1: Olist Marketplace Analytics Dashboard -->
@@ -153,28 +143,31 @@
         </div>
       </a>
 
-      <!-- KAFELEK 2: GUS (in progress) -->
-      <div class="card soon">
+      <!-- KAFELEK 2: Analiza rynku pracy i wynagrodzeń w ochronie zdrowia (GUS) -->
+      <a class="card" href="https://github.com/Charlotte-gabrielle/Rynek-pracy-GUS" target="_blank" rel="noopener">
         <div>
-          <span class="badge">In Progress</span>
-          <div class="icon">📊</div>
-          <h2>Labor Costs &amp; HR Budget Simulator (GUS)</h2>
-          <p>End-to-end analysis of Polish labor market trends, wages, and turnover indicators across regions and industries with a What-If budget simulator.</p>
+          <span class="badge">People Analytics</span>
+          <div class="icon">🏥</div>
+          <h2>Analiza rynku pracy i wynagrodzeń w ochronie zdrowia (GUS)</h2>
+          <p>Interaktywny dashboard Power BI analizujący wynagrodzenia, koncentrację wakatów i ruch kadr w polskiej ochronie zdrowia (2018-2024) wraz z symulatorem skali placówki.</p>
+          <div class="stats">
+            <strong>Kluczowe wnioski (2024):</strong> 8,63 tys. zł śr. płacy (+14,5% r/r) • 48,8% wakatów w TOP 3 województwach • +206,4 bilansu miejsc pracy (wskaźnik tworzenia 1,8).
+          </div>
           <div class="tags">
             <span class="tag">Power BI</span>
-            <span class="tag">SQL</span>
             <span class="tag">Power Query</span>
-            <span class="tag">What-If DAX</span>
+            <span class="tag">DAX</span>
+            <span class="tag">What-If</span>
           </div>
         </div>
         <div class="bars">
-          <span style="height:35%"></span>
-          <span style="height:60%"></span>
-          <span style="height:50%"></span>
-          <span style="height:85%"></span>
+          <span style="height:40%"></span>
           <span style="height:70%"></span>
+          <span style="height:60%"></span>
+          <span style="height:90%"></span>
+          <span style="height:75%"></span>
         </div>
-      </div>
+      </a>
     </div>
   </div>
 </body>
